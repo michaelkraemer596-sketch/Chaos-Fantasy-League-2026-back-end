@@ -1,0 +1,41 @@
+[
+  ["Josh Allen","QB","BUF"], ["James Cook","RB","BUF"], ["Ray Davis","RB","BUF"], ["Khalil Shakir","WR","BUF"], ["Keon Coleman","WR","BUF"], ["Dalton Kincaid","TE","BUF"], ["Tyler Bass","K","BUF"], ["Buffalo Bills","DST","BUF"],
+  ["Tua Tagovailoa","QB","MIA"], ["De'Von Achane","RB","MIA"], ["Raheem Mostert","RB","MIA"], ["Tyreek Hill","WR","MIA"], ["Jaylen Waddle","WR","MIA"], ["Jonnu Smith","TE","MIA"], ["Jason Sanders","K","MIA"], ["Miami Dolphins","DST","MIA"],
+  ["Drake Maye","QB","NE"], ["Rhamondre Stevenson","RB","NE"], ["Antonio Gibson","RB","NE"], ["DeMario Douglas","WR","NE"], ["Kendrick Bourne","WR","NE"], ["Hunter Henry","TE","NE"], ["Joey Slye","K","NE"], ["New England Patriots","DST","NE"],
+  ["Justin Fields","QB","NYJ"], ["Breece Hall","RB","NYJ"], ["Braelon Allen","RB","NYJ"], ["Garrett Wilson","WR","NYJ"], ["Mike Williams","WR","NYJ"], ["Tyler Conklin","TE","NYJ"], ["Nick Folk","K","NYJ"], ["New York Jets","DST","NYJ"],
+
+  ["Lamar Jackson","QB","BAL"], ["Derrick Henry","RB","BAL"], ["Justice Hill","RB","BAL"], ["Zay Flowers","WR","BAL"], ["Rashod Bateman","WR","BAL"], ["Mark Andrews","TE","BAL"], ["Justin Tucker","K","BAL"], ["Baltimore Ravens","DST","BAL"],
+  ["Joe Burrow","QB","CIN"], ["Chase Brown","RB","CIN"], ["Zack Moss","RB","CIN"], ["Ja'Marr Chase","WR","CIN"], ["Tee Higgins","WR","CIN"], ["Mike Gesicki","TE","CIN"], ["Evan McPherson","K","CIN"], ["Cincinnati Bengals","DST","CIN"],
+  ["Jameis Winston","QB","CLE"], ["Jerome Ford","RB","CLE"], ["Nyheim Hines","RB","CLE"], ["Jerry Jeudy","WR","CLE"], ["Elijah Moore","WR","CLE"], ["David Njoku","TE","CLE"], ["Dustin Hopkins","K","CLE"], ["Cleveland Browns","DST","CLE"],
+  ["Russell Wilson","QB","PIT"], ["Najee Harris","RB","PIT"], ["Jaylen Warren","RB","PIT"], ["George Pickens","WR","PIT"], ["Van Jefferson","WR","PIT"], ["Pat Freiermuth","TE","PIT"], ["Chris Boswell","K","PIT"], ["Pittsburgh Steelers","DST","PIT"],
+
+  ["C.J. Stroud","QB","HOU"], ["Joe Mixon","RB","HOU"], ["Dameon Pierce","RB","HOU"], ["Nico Collins","WR","HOU"], ["Stefon Diggs","WR","HOU"], ["Dalton Schultz","TE","HOU"], ["Ka'imi Fairbairn","K","HOU"], ["Houston Texans","DST","HOU"],
+  ["Anthony Richardson","QB","IND"], ["Jonathan Taylor","RB","IND"], ["Trey Sermon","RB","IND"], ["Michael Pittman Jr.","WR","IND"], ["Josh Downs","WR","IND"], ["Drew Ogletree","TE","IND"], ["Matt Gay","K","IND"], ["Indianapolis Colts","DST","IND"],
+  ["Trevor Lawrence","QB","JAX"], ["Travis Etienne","RB","JAX"], ["Tank Bigsby","RB","JAX"], ["Brian Thomas Jr.","WR","JAX"], ["Christian Kirk","WR","JAX"], ["Evan Engram","TE","JAX"], ["Cam Little","K","JAX"], ["Jacksonville Jaguars","DST","JAX"],
+  ["Will Levis","QB","TEN"], ["Tony Pollard","RB","TEN"], ["Tyjae Spears","RB","TEN"], ["Calvin Ridley","WR","TEN"], ["Treylon Burks","WR","TEN"], ["Chigoziem Okonkwo","TE","TEN"], ["Brayden Narveson","K","TEN"], ["Tennessee Titans","DST","TEN"],
+
+  ["Bo Nix","QB","DEN"], ["Javonte Williams","RB","DEN"], ["Jaleel McLaughlin","RB","DEN"], ["Courtland Sutton","WR","DEN"], ["Marvin Mims","WR","DEN"], ["Adam Trautman","TE","DEN"], ["Wil Lutz","K","DEN"], ["Denver Broncos","DST","DEN"],
+  ["Patrick Mahomes","QB","KC"], ["Isiah Pacheco","RB","KC"], ["Kareem Hunt","RB","KC"], ["Xavier Worthy","WR","KC"], ["Rashee Rice","WR","KC"], ["Travis Kelce","TE","KC"], ["Harrison Butker","K","KC"], ["Kansas City Chiefs","DST","KC"],
+  ["Justin Herbert","QB","LAC"], ["J.K. Dobbins","RB","LAC"], ["Gus Edwards","RB","LAC"], ["Ladd McConkey","WR","LAC"], ["Quentin Johnston","WR","LAC"], ["Will Dissly","TE","LAC"], ["Cameron Dicker","K","LAC"], ["Los Angeles Chargers","DST","LAC"],
+  ["Aidan O'Connell","QB","LV"], ["Alexander Mattison","RB","LV"], ["Zamir White","RB","LV"], ["Jakobi Meyers","WR","LV"], ["Tre Tucker","WR","LV"], ["Brock Bowers","TE","LV"], ["Daniel Carlson","K","LV"], ["Las Vegas Raiders","DST","LV"],
+
+  ["Dak Prescott","QB","DAL"], ["Rico Dowdle","RB","DAL"], ["Ezekiel Elliott","RB","DAL"], ["CeeDee Lamb","WR","DAL"], ["Jalen Tolbert","WR","DAL"], ["Jake Ferguson","TE","DAL"], ["Brandon Aubrey","K","DAL"], ["Dallas Cowboys","DST","DAL"],
+  ["Drew Lock","QB","NYG"], ["Tyrone Tracy Jr.","RB","NYG"], ["Devin Singletary","RB","NYG"], ["Malik Nabers","WR","NYG"], ["Wan'Dale Robinson","WR","NYG"], ["Theo Johnson","TE","NYG"], ["Greg Joseph","K","NYG"], ["New York Giants","DST","NYG"],
+  ["Jalen Hurts","QB","PHI"], ["Saquon Barkley","RB","PHI"], ["Kenneth Gainwell","RB","PHI"], ["A.J. Brown","WR","PHI"], ["DeVonta Smith","WR","PHI"], ["Dallas Goedert","TE","PHI"], ["Jake Elliott","K","PHI"], ["Philadelphia Eagles","DST","PHI"],
+  ["Jayden Daniels","QB","WAS"], ["Brian Robinson Jr.","RB","WAS"], ["Austin Ekeler","RB","WAS"], ["Terry McLaurin","WR","WAS"], ["Jahan Dotson","WR","WAS"], ["Zach Ertz","TE","WAS"], ["Austin Seibert","K","WAS"], ["Washington Commanders","DST","WAS"],
+
+  ["Caleb Williams","QB","CHI"], ["D'Andre Swift","RB","CHI"], ["Roschon Johnson","RB","CHI"], ["DJ Moore","WR","CHI"], ["Rome Odunze","WR","CHI"], ["Cole Kmet","TE","CHI"], ["Cairo Santos","K","CHI"], ["Chicago Bears","DST","CHI"],
+  ["Jared Goff","QB","DET"], ["Jahmyr Gibbs","RB","DET"], ["David Montgomery","RB","DET"], ["Amon-Ra St. Brown","WR","DET"], ["Jameson Williams","WR","DET"], ["Sam LaPorta","TE","DET"], ["Jake Bates","K","DET"], ["Detroit Lions","DST","DET"],
+  ["Jordan Love","QB","GB"], ["Josh Jacobs","RB","GB"], ["Emanuel Wilson","RB","GB"], ["Jayden Reed","WR","GB"], ["Christian Watson","WR","GB"], ["Tucker Kraft","TE","GB"], ["Brandon McManus","K","GB"], ["Green Bay Packers","DST","GB"],
+  ["J.J. McCarthy","QB","MIN"], ["Aaron Jones","RB","MIN"], ["Ty Chandler","RB","MIN"], ["Justin Jefferson","WR","MIN"], ["Jordan Addison","WR","MIN"], ["T.J. Hockenson","TE","MIN"], ["Will Reichard","K","MIN"], ["Minnesota Vikings","DST","MIN"],
+
+  ["Michael Penix Jr.","QB","ATL"], ["Bijan Robinson","RB","ATL"], ["Tyler Allgeier","RB","ATL"], ["Drake London","WR","ATL"], ["Darnell Mooney","WR","ATL"], ["Kyle Pitts","TE","ATL"], ["Younghoe Koo","K","ATL"], ["Atlanta Falcons","DST","ATL"],
+  ["Bryce Young","QB","CAR"], ["Chuba Hubbard","RB","CAR"], ["Miles Sanders","RB","CAR"], ["Xavier Legette","WR","CAR"], ["Adam Thielen","WR","CAR"], ["Tommy Tremble","TE","CAR"], ["Eddy Pineiro","K","CAR"], ["Carolina Panthers","DST","CAR"],
+  ["Derek Carr","QB","NO"], ["Alvin Kamara","RB","NO"], ["Kendre Miller","RB","NO"], ["Chris Olave","WR","NO"], ["Rashid Shaheed","WR","NO"], ["Juwan Johnson","TE","NO"], ["Blake Grupe","K","NO"], ["New Orleans Saints","DST","NO"],
+  ["Baker Mayfield","QB","TB"], ["Bucky Irving","RB","TB"], ["Rachaad White","RB","TB"], ["Mike Evans","WR","TB"], ["Chris Godwin","WR","TB"], ["Cade Otton","TE","TB"], ["Chase McLaughlin","K","TB"], ["Tampa Bay Buccaneers","DST","TB"],
+
+  ["Kyler Murray","QB","ARI"], ["James Conner","RB","ARI"], ["Trey Benson","RB","ARI"], ["Marvin Harrison Jr.","WR","ARI"], ["Michael Wilson","WR","ARI"], ["Trey McBride","TE","ARI"], ["Matt Prater","K","ARI"], ["Arizona Cardinals","DST","ARI"],
+  ["Matthew Stafford","QB","LAR"], ["Kyren Williams","RB","LAR"], ["Blake Corum","RB","LAR"], ["Puka Nacua","WR","LAR"], ["Cooper Kupp","WR","LAR"], ["Colby Parkinson","TE","LAR"], ["Joshua Karty","K","LAR"], ["Los Angeles Rams","DST","LAR"],
+  ["Brock Purdy","QB","SF"], ["Christian McCaffrey","RB","SF"], ["Jordan Mason","RB","SF"], ["Deebo Samuel","WR","SF"], ["Brandon Aiyuk","WR","SF"], ["George Kittle","TE","SF"], ["Jake Moody","K","SF"], ["San Francisco 49ers","DST","SF"],
+  ["Geno Smith","QB","SEA"], ["Kenneth Walker III","RB","SEA"], ["Zach Charbonnet","RB","SEA"], ["Jaxon Smith-Njigba","WR","SEA"], ["DK Metcalf","WR","SEA"], ["Noah Fant","TE","SEA"], ["Jason Myers","K","SEA"], ["Seattle Seahawks","DST","SEA"]
+]

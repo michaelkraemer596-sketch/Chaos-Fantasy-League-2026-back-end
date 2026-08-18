@@ -1,0 +1,21 @@
+{
+  "name": "league-of-chaos-backend",
+  "version": "1.0.0",
+  "description": "Backend for League of Chaos: real NFL player pool, live weekly stats sync, custom scoring engine, and automated Weekly Insanity rules (starting with the Dice Roll of Betrayal).",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "seed": "node scripts/seed.js",
+    "dev": "node src/server.js",
+    "start": "node src/server.js",
+    "sync-week": "node scripts/manualSync.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "node-cron": "^3.0.3"
+  }
+}
