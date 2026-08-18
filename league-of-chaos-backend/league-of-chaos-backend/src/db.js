@@ -1,5 +1,6 @@
 const Database = require('better-sqlite3');
 const path = require('path');
+const fs = require('fs');
 
 const db = new Database(path.join(__dirname, '..', 'league.db'));
 db.pragma('journal_mode = WAL');
@@ -104,7 +105,7 @@ db.prepare('INSERT OR IGNORE INTO season_state (id, current_week, season_year) V
 
 const CORE_RULES = [
   ['dice_roll_of_betrayal', 'The Dice Roll of Betrayal', "Every Tuesday, roll a 7-sided die (1=QB,2=RB1,3=RB2,4=WR1,5=WR2,6=TE,7=FLEX). Rank teams by that week's score; the slot's player trickles from each rank to the next-lowest rank, wrapping from last back to first.", 1],
-  ['wandering_kickers', 'Wandering Kickers', 'Kickers are automatically swapped out each week — no team may use the same kicker twice in a season.', 1],
+  ['wandering_kickers', 'Wandering Kickers', 'Kickers are automatically swapped out each week â€” no team may use the same kicker twice in a season.', 1],
   ['combo_breaker_rain_showers', 'Combo-Breaker Rain Showers', "Win three weeks in a row and receptions stop earning points for you until the streak breaks.", 1],
   ['kings_blessing', "The King's Blessing", 'The single highest-scoring player of the week loses 10 points the following week; that owner reassigns the 10 points to a team of their choosing.', 1],
   ['urchins_hope', "The Urchin's Hope", 'The single lowest-scoring player of the week may pull one benched player back into scoring the following week.', 1],
@@ -113,4 +114,29 @@ const CORE_RULES = [
 const ruleInsert = db.prepare('INSERT OR IGNORE INTO rules (key, title, description, enabled) VALUES (?,?,?,?)');
 for (const r of CORE_RULES) ruleInsert.run(...r);
 
+// Auto-seed the real NFL player pool on first boot. This used to require
+// running `npm run seed` by hand after deploying â€” some hosts (like
+// Railway's free tier) don't give you an easy shell to do that, so instead
+// we just check on every startup and seed automatically if it's still empty.
+// Safe to run every time: INSERT OR IGNORE means it won't duplicate players
+// on later boots once they're already there.
+const playerCount = db.prepare('SELECT COUNT(*) c FROM players').get().c;
+if (playerCount === 0) {
+  const seedPath = path.join(__dirname, '..', 'data', 'players.seed.json');
+  if (fs.existsSync(seedPath)) {
+    const raw = JSON.parse(fs.readFileSync(seedPath, 'utf8'));
+    const insertPlayer = db.prepare('INSERT OR IGNORE INTO players (name, pos, nfl_team) VALUES (?, ?, ?)');
+    let seeded = 0;
+    for (const [name, pos, team] of raw) {
+      const info = insertPlayer.run(name, pos, team);
+      if (info.changes) seeded++;
+    }
+    console.log(`[db] Auto-seeded ${seeded} players on first boot.`);
+  } else {
+    console.warn('[db] players.seed.json not found â€” player pool will be empty until seeded.');
+  }
+}
+
 module.exports = db;
+
+
